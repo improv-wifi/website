@@ -36,7 +36,7 @@ The Serial SDK for JavaScript contains everything you need to offer Improv provi
 ```html
 <script
   type="module"
-  src="https://unpkg.com/@improv-wifi/serial-sdk@3/dist/web/serial-launch-button.js"
+  src="https://unpkg.com/@improv-wifi/serial-sdk@3.0.1/dist/web/serial-launch-button.js"
 ></script>
 
 <improv-wifi-serial-launch-button></improv-wifi-serial-launch-button>
